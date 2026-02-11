@@ -41,7 +41,7 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: [Connect Four](https://connect-four-game-gamma-one.vercel.app/)
+- Live Site URL: [Connect Four](https://connect-four-two-kappa.vercel.app/)
 
 ## My process
 
@@ -95,4 +95,4 @@ const getAIMove = (board, aiPlayer, opponent) => {
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+- Kolade Abdulazeez
