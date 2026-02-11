@@ -6,9 +6,14 @@ export default function PauseMenu({ onContinue, onRestart, onQuit }) {
     const btnClass =
         "w-full py-6 md:py-5 px-6 text-xl md:text-2xl font-bold uppercase border-[3px] border-black rounded-[20px] cursor-pointer tracking-wider transition-all shadow-3d hover:border-dark-purple hover:shadow-[0_10px_0_#5C2DD5] active:translate-y-[2px] active:shadow-3d-small text-center";
 
+    const handleRestart = () => {
+        onRestart();
+        onContinue(); // Close the menu
+    };
+
     return (
-        <div className={overlayClass}>
-            <div className={contentClass}>
+        <div className={overlayClass} onClick={onContinue}>
+            <div className={contentClass} onClick={(e) => e.stopPropagation()}>
                 <h2 className="text-[56px] font-bold text-white mb-10 uppercase leading-none">
                     Pause
                 </h2>
@@ -16,7 +21,7 @@ export default function PauseMenu({ onContinue, onRestart, onQuit }) {
                     <button className={`${btnClass} bg-white text-black`} onClick={onContinue}>
                         Continue Game
                     </button>
-                    <button className={`${btnClass} bg-white text-black`} onClick={onRestart}>
+                    <button className={`${btnClass} bg-white text-black`} onClick={handleRestart}>
                         Restart
                     </button>
                     <button
